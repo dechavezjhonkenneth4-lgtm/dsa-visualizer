@@ -1,0 +1,187 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Group 2 | DSA Algorithm Visualizer</title>
+  <script>document.documentElement.className='js'</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#home">Group 2</a>
+    <div><a data-v="home" href="#home">Home</a><a data-v="algos" href="#algos">Algorithms</a><a class="pill" href="#algos">Start →</a></div>
+  </nav>
+
+  <!-- ============ PAGE 1: FRONT PAGE ============ -->
+  <div class="view" id="v-home">
+    <main class="page">
+    <section class="hero">
+      <div class="ht">
+        <span class="badge">Group 2 · Final Project</span>
+        <h1>Algorithm <em>Visualizer</em></h1>
+        <p class="lead">A website that lets you <b>watch</b> sorting and searching algorithms work, one step at a time, so Data Structures and Algorithms is easier to understand.</p>
+        <!-- EDIT: change the subject, course/section, and instructor below -->
+        <div class="meta">
+          <span><small>Subject</small>Data Structures and Algorithms</span>
+          <span><small>Course / Section</small>DIT 2 </span>
+          <span><small>Instructor</small>Sir Rommel Duran Manuquil</span>
+        </div>
+        <div class="cta">
+          <a class="primary" href="#algos">▶ Start</a>
+          <a class="ghost" href="#team">Meet the team ↓</a>
+        </div>
+      </div>
+      <div class="hv">
+        <div id="heroBars"></div>
+      </div>
+    </section>
+
+    <section class="stats5 rev">
+      <div><b data-n="9">0</b>Algorithms</div>
+      <div><b data-n="7">0</b>Sorting</div>
+      <div><b data-n="2">0</b>Searching</div>
+      <div><b data-n="5">0</b>Members</div>
+    </section>
+
+    <section id="team" class="rev">
+      <h2 class="sec">Meet Group 2</h2>
+      <p class="sub">Click a card to flip it.</p>
+      <!-- EDIT: photos (dechavez.jpg, garcia.jpg, ...) are in the same folder as index.html. Change names, roles, and algorithms here -->
+      <div class="team5">
+        <div class="pc" tabindex="0"><div class="pi">
+          <div class="pf"><div class="ph"><span>1</span><img src="dechavez.jpg" alt="" onerror="this.remove()"></div><b>Jhon Kenneth De Chavez</b></div>
+          <div class="pb"><b>Jhon Kenneth De Chavez</b><p>Role<br><u>Group Leader</u></p><p>Explains<br><u>Bubble Sort</u></p></div>
+        </div></div>
+        <div class="pc" tabindex="0"><div class="pi">
+          <div class="pf"><div class="ph"><span>2</span><img src="garcia.jpg" alt="" onerror="this.remove()"></div><b>Kerstell Jane D. Garcia</b></div>
+          <div class="pb"><b>Kerstell Jane D. Garcia</b><p>Role<br><u>Member</u></p><p>Explains<br><u>Selection Sort</u></p></div>
+        </div></div>
+        <div class="pc" tabindex="0"><div class="pi">
+          <div class="pf"><div class="ph"><span>3</span><img src="quizana.jpg" alt="" onerror="this.remove()"></div><b>Jerimy Quizana</b></div>
+          <div class="pb"><b>Jerimy Quizana</b><p>Role<br><u>Member</u></p><p>Explains<br><u>Insertion Sort</u></p></div>
+        </div></div>
+        <div class="pc" tabindex="0"><div class="pi">
+          <div class="pf"><div class="ph"><span>4</span><img src="erna.jpg" alt="" onerror="this.remove()"></div><b>Laurence Erna</b></div>
+          <div class="pb"><b>Laurence Erna</b><p>Role<br><u>Member</u></p><p>Explains<br><u>Quick Sort</u></p></div>
+        </div></div>
+        <div class="pc" tabindex="0"><div class="pi">
+          <div class="pf"><div class="ph"><span>5</span><img src="mercado.jpg" alt="" onerror="this.remove()"></div><b>Jhon Mark Mercado</b></div>
+          <div class="pb"><b>Jhon Mark Mercado</b><p>Role<br><u>Member</u></p><p>Explains<br><u>Merge Sort</u></p></div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="end rev">
+      <h2>Ready to see the algorithms in action?</h2>
+      <a class="primary" href="#algos">▶ Start</a>
+    </section>
+    </main>
+  </div>
+
+  <!-- ============ PAGE 2: CHOOSE AN ALGORITHM ============ -->
+  <div class="view" id="v-algos" hidden>
+    <main class="page top">
+      <h2 class="sec">Choose an algorithm</h2>
+      <p class="sub">Pick one to watch its animation. You can read the explanation and code after.</p>
+      <h3 class="gh">Sorting algorithms</h3>
+      <div class="ag">
+          <a class="ac" href="#bubble"><i>1</i><b>Bubble Sort</b><small>Biggest values bubble up to the end.</small></a>
+          <a class="ac" href="#selection"><i>2</i><b>Selection Sort</b><small>Pick the smallest, put it first.</small></a>
+          <a class="ac" href="#insertion"><i>3</i><b>Insertion Sort</b><small>Like sorting playing cards in hand.</small></a>
+          <a class="ac" href="#quick"><i>4</i><b>Quick Sort</b><small>Split around a pivot, then repeat.</small></a>
+          <a class="ac" href="#counting"><i>5</i><b>Counting Sort</b><small>Count each value, then rebuild.</small></a>
+          <a class="ac" href="#radix"><i>6</i><b>Radix Sort</b><small>Sort digit by digit.</small></a>
+          <a class="ac" href="#merge"><i>7</i><b>Merge Sort</b><small>Split in halves, merge in order.</small></a>
+      </div>
+      <h3 class="gh">Searching algorithms</h3>
+      <div class="ag">
+          <a class="ac s" href="#linear"><i>8</i><b>Linear Search</b><small>Check every item, one by one.</small></a>
+          <a class="ac s" href="#binary"><i>9</i><b>Binary Search</b><small>Cut the sorted list in half each time.</small></a>
+      </div>
+    </main>
+  </div>
+
+  <!-- ============ PAGE 3: ONE ALGORITHM (animation, explanation, code, complexity) ============ -->
+  <div class="view" id="v-sim" hidden>
+    <div class="simwrap">
+      <div class="simtop">
+        <a class="back" href="#algos">← All algorithms</a>
+        <div class="pn"><a id="prev" class="ghost" href="#">‹ Prev</a><a id="next" class="ghost" href="#">Next ›</a></div>
+      </div>
+      <h2 class="simtitle" id="in"></h2>
+      <div class="tabs">
+        <button class="tab on" data-t="anim">Animation</button>
+        <button class="tab" data-t="exp">Explanation</button>
+        <button class="tab" data-t="code">Code</button>
+        <button class="tab" data-t="cx">Complexity</button>
+      </div>
+
+      <div class="panel" id="p-anim">
+        <div class="animgrid">
+        <div class="card">
+        <div class="ctrl">
+          <label>Array size: <b id="nv">20</b><input type="range" id="n" min="5" max="40" value="20"></label>
+          <label>Speed<input type="range" id="sp" min="1" max="100" value="60"></label>
+          <label id="tl" style="display:none">Target<input type="number" id="tg" value="42"></label>
+          <button id="nw" class="ghost">New array</button>
+        </div>
+        <select id="alg" hidden></select>
+        <div id="vis"></div>
+        <div class="legend">
+          <span><i class="l0"></i>Unsorted</span><span><i class="l1"></i>Comparing</span>
+          <span><i class="l2"></i>Swap / Write</span><span><i class="l3"></i>Sorted / Found</span><span><i class="l4"></i>Search range</span>
+        </div>
+        <div id="msg"></div>
+        <div class="btns">
+          <button id="go" class="primary">▶ Start</button>
+          <button id="stp" class="ghost">Step</button>
+          <button id="rs" class="ghost">Reset</button>
+          <div class="stats"><div>Comparisons<b id="cc">0</b></div><div>Swaps / Writes<b id="sc">0</b></div></div>
+        </div>
+        </div>
+        <div class="card pseudo">
+          <h3 id="pt">Code (Python)</h3>
+          <p class="hint">The highlighted line is the code running right now.</p>
+          <div id="pseudo"></div>
+        </div>
+        </div>
+        <div class="goexp"><span>Want to know how it works?</span><button class="primary" id="toexp">Read the explanation →</button></div>
+      </div>
+
+      <div class="panel" id="p-exp" hidden>
+        <div class="card">
+          <h2>How it works</h2>
+          <div id="id"></div>
+          <h3>Manual Run Through</h3>
+          <ol id="steps"></ol>
+        </div>
+        <div class="goexp"><span>Ready to see the code?</span><button class="primary" id="tocode">Show the code →</button></div>
+      </div>
+
+      <div class="panel" id="p-code" hidden>
+        <div class="card">
+          <h2>Implementation</h2>
+          <p>To write this algorithm in code, we need:</p>
+          <ol id="need"></ol>
+          <div class="codehead"><h3 id="ct">Python code</h3><button id="cp" class="ghost">Copy code</button></div>
+          <pre><code id="code"></code></pre>
+          <div class="note alt"><b>Best used when:</b> <span id="use"></span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-cx" hidden>
+        <div class="card">
+          <h2>Time Complexity</h2>
+          <div class="g" id="ig"></div>
+          <h3>Why?</h3>
+          <p id="tc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>Group 2 · Made with HTML, CSS &amp; JavaScript<br>Reference: <a href="https://www.w3schools.com/dsa/" target="_blank" rel="noopener">W3Schools DSA Tutorial</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
